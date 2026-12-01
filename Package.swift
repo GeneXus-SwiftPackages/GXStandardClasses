@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXStandardClassesWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXDataLayer.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXDataLayer.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXStandardClassesWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXStandardClasses",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXStandardClasses-5.0.0.xcframework.zip",
-			checksum: "41c51024336c4bb6a04651b73ebf241d9fcfc25a0fc6e3eddac8862e2ce5025a"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXStandardClasses-5.0.4.xcframework.zip",
+			checksum: "2722163eef8d8bd95b525a31c7a180ac2241284c05ff4e2738827700316ecc02"
 		)
 	]
 )
